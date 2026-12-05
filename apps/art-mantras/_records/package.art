@@ -41,17 +41,4 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
-
-- TBD
-
-**Scripts:**
-
-- Package Script Set: Micro App Serve
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: Micro App
-- Scaffolder Skeleton: Package Common
-
 **License:** License: Noodlestan 2026 MIT
