@@ -20,6 +20,7 @@ Creative and experimental micro projects developed entirely using Artificials.
 - **$** `npm run turbo test` — Run tests in all packages.
 - **$** `npm run turbo lint` — Lint all packages (Prettier + ESLint).
 - **$** `npm run ci` — Run all CI scripts in all packages.
+- **$** `npm run peer:check` — Enforce Noodlestan Commons conventions.
 
 ## License
 
